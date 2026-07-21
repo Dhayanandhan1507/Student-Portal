@@ -1,0 +1,62 @@
+.card {
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.card-hoverable {
+  cursor: pointer;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.card-title-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.card-subtitle {
+  font-size: 0.85rem;
+  color: var(--gray-500);
+}
+
+.card-body {
+  font-size: 0.95rem;
+  color: var(--gray-700);
+}
+
+body.dark .card {
+  --surface: #1e293b;
+  --border: #334155;
+}
+
+body.dark .card-subtitle {
+  color: var(--gray-400);
+}
+
+body.dark .card-body {
+  color: var(--gray-300);
+}

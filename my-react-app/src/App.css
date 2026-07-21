@@ -1,0 +1,13 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-section {
+  scroll-margin-top: 80px;
+}
+
+main {
+  flex: 1;
+}
