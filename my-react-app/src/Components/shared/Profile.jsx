@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { motion } from 'framer-motion';
 import { FiUser, FiMail, FiEdit2, FiSave, FiLogOut, FiCheckCircle, FiMoon, FiSun } from 'react-icons/fi';
 import { useTheme } from './ThemeContext';
 import { useToast } from './Toast';
